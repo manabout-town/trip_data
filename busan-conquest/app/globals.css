@@ -1,0 +1,22 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: light;
+}
+
+html, body {
+  background: #F5F7FB;
+  color: #0F1C35;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* v2 HTML의 부드러운 애니메이션 토큰 */
+.tap {
+  transition: transform 0.15s ease, box-shadow 0.2s ease;
+}
+.tap:active {
+  transform: scale(0.97);
+}
